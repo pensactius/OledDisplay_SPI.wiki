@@ -1,0 +1,6 @@
+![](https://github.com/pensactius/Wemos-D1-mini/blob/master/assets/OledDisplaySPI.jpeg)
+# Introducción
+TODO
+# Conexión
+![](https://github.com/pensactius/Wemos-D1-mini/blob/master/assets/OledDisplaySPI_conexion.png)
+
