@@ -2,5 +2,5 @@
 # Introducción
 TODO
 # Conexión
-![](https://github.com/pensactius/Wemos-D1-mini/blob/master/assets/OledDisplaySPI_conexion.png)
+![](https://github.com/pensactius/OledDisplay_SPI/blob/master/assets/OledDisplaySPI_conexion.png)
 
