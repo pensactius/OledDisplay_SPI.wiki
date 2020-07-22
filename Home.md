@@ -1,7 +1,34 @@
 ![](https://github.com/pensactius/OledDisplay_SPI/blob/master/assets/OledDisplaySPI.jpeg)
-# Introducción
-TODO
-# Conexión
+
+
+# INTRODUCCIÓN
+
+_(La siguiente información está extraído de [https://www.luisllamas.es/conectar-arduino-a-una-pantalla-oled-de-0-96/](https://www.luisllamas.es/conectar-arduino-a-una-pantalla-oled-de-0-96/))_
+
+Un OLED (Organic light-emitting diode) es un tipo de LED en el que la capa emisiva es está formada por un compuesto orgánico que emite luz en respuesta a la electricidad.
+
+Al igual que el resto de tipos de pantallas, las OLED necesitan un controlador específico que convierta los datos recibidos en las señales electrónicas para controlar la pantalla.
+
+Las pantallas OLED tienen la **ventaja de tener un consumo muy bajo**, en torno a 20mA, dado que solo se enciende el pixel necesario y no requieren de backlight. Esto es especialmente interesante en aplicaciones que funcionan con baterías.
+
+Además, **tienen una mejor visibilidad en ambientes luminosos**, como bajo el sol. Aunque el pequeño tamaño de estas pantallas OLED de 0.96" pueden ser un problema para su correcta visualización.
+
+La comunicación puede realizarse, según modelos, por bus SPI o por bus I2C por lo que es sencillo obtener los datos medidos. La tensión de alimentación admite voltajes de 3.3V y 5V.
+
+En el campo de la electrónica casera, se comercializan unas pequeñas pantallas OLED de diferentes tamaños -los más habituales de 0.96" o 1.3"- listas para conectar a Arduino. Estas pantallas incorporan el controlador SDD1306 o SH1106 y tienen un tamaño muy reducido (de 25mm x 14mm la de 0.96" y 29mm x 15mm las de 1.3"). Son **monocromas y tienen una resolución de 128x64 pixels**
+
+## ATENCIÓN
+Si buscamos estas pantallas en _Aliexpress_ o similares nos encontraremos que es muy confuso saber qué modelo estás comprando. Es importante fijarse qué protocolo usan (I2C vs SPI) y el controlador (SSD1306 vs SH1106). No hay que asumir que por tener controlador SSD1306 será I2C o viceversa, ya que puede haber SSD1306 I2C y SPI y lo mismo para el SH1106. 
+
+Respecto al protocolo, podemos guiarnos por el número de pines, en general las que usan SPI tendrán 7pines y las que usan I2C 4 pines. Debajo dejo una muestra de una pantalla I2C y SPI:
+
+![](https://www.tiendatec.es/3385-large_default/pantalla-oled-096-128x64-azul-amarillo-i2c-iic-sdd1306-para-arduino.jpg)
+*Pantalla OLED protocolo I2C (4 pines)*
+![](https://solectroshop.com/1101-large_default/pantalla-oled-096-128x64-blanco-spi-i2c-7-pines.jpg)
+*Pantalla OLED protocolo SPI (7 pines)*
+
+# ESQUEMA MONTAJE
+
 ![](https://github.com/pensactius/OledDisplay_SPI/blob/master/assets/OledDisplaySPI_conexion.png)
 
 # Programa "Hello World"
