@@ -20,12 +20,9 @@ En el campo de la electrónica casera, se comercializan unas pequeñas pantallas
 ## ATENCIÓN
 Si buscamos estas pantallas en _Aliexpress_ o similares nos encontraremos que es muy confuso saber qué modelo estás comprando. Es importante fijarse qué protocolo usan (I2C vs SPI) y el controlador (SSD1306 vs SH1106). No hay que asumir que por tener controlador SSD1306 será I2C o viceversa, ya que puede haber SSD1306 I2C y SPI y lo mismo para el SH1106. 
 
-Respecto al protocolo, podemos guiarnos por el número de pines, en general las que usan SPI tendrán 7pines y las que usan I2C 4 pines. Debajo dejo una muestra de una pantalla I2C y SPI:
+Respecto al protocolo, podemos guiarnos por el número de pines, en general las que usan SPI tendrán 7pines y las que usan I2C 4 pines. Debajo dejo una muestra de una pantalla I2C y otra SPI:
 
-![](https://www.tiendatec.es/3385-large_default/pantalla-oled-096-128x64-azul-amarillo-i2c-iic-sdd1306-para-arduino.jpg)
-*Pantalla OLED protocolo I2C (4 pines)*
-![](https://solectroshop.com/1101-large_default/pantalla-oled-096-128x64-blanco-spi-i2c-7-pines.jpg)
-*Pantalla OLED protocolo SPI (7 pines)*
+![](https://github.com/pensactius/OledDisplay_SPI/blob/master/assets/i2c_vs_spi.png)
 
 # ESQUEMA MONTAJE
 
