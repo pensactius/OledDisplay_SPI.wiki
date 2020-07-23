@@ -1,0 +1,2 @@
+# Fuentes y símbolos
+La librería **u8g2** dispone de una cantidad ingente de fuentes a elegir. En el [siguiente enlace](https://github.com/olikraus/u8g2/wiki/fntgrp) encontraremos todas las fuentes agrupadas según diferentes criterios. 
