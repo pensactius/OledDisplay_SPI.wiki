@@ -37,5 +37,8 @@ void loop() {
 
 }
 ```
+
 Y el resultado es el siguiente:
-[u8g2: Combiando multiples fuentes](https://github.com/pensactius/OledDisplay_SPI/blob/master/assets/u8g2_varias_fuentes640x360.jpg)
+
+
+![Combiando multiples fuentes](https://github.com/pensactius/OledDisplay_SPI/blob/master/assets/u8g2_varias_fuentes640x360.jpg)
