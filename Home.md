@@ -54,4 +54,5 @@ void loop() {
 }
 
 ```
-
+### Ejercicio
+1. Modifica el programa anterior para mostrar un texto lo suficientemente largo para necesitar dos líneas. Por ejemplo, muestra el mensaje _Esto es una prueba de texto largo_. Si intentas escribir este texto directamente verás que queda "cortado" por la derecha. Deberás escribir dos sentencias ```drawStr()```, con su correspondientes coordenadas. Sabiendo que la fuente _u8g2_font_ncenB10_tr_ tiene una altura de 15 pixels, deberás calcular qué coordenada _y_ usar para que aparezca una línea debajo de la otra.
